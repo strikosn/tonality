@@ -148,5 +148,28 @@
         { "relative_pitch":  96, "label_fname": "b" },
         { "relative_pitch": 102, "label_fname": "c" }
       ]
+    },
+    {
+      "_comment": "εωθινόν Β' ήχος Β",
+      "steps": [
+        { "relative_pitch":   0, "label_fname": "g" },
+        { "relative_pitch":  12, "label_fname": "a" },
+        { "relative_pitch":  22, "label_fname": "b" },
+        { "relative_pitch":  30, "label_fname": "c" },
+        { "relative_pitch":  42, "label_fname": "d" },
+        { "relative_pitch":  48, "label_fname": "e" },
+        { "relative_pitch":  50, "label_fname": "e" },
+        { "relative_pitch":  52, "label_fname": "e" },
+        { "relative_pitch":  60, "label_fname": "f" },
+        { "relative_pitch":  64, "label_fname": "f" },
+        { "relative_pitch":  68, "label_fname": "f" },
+        { "relative_pitch":  72, "label_fname": "g" },
+        { "relative_pitch":  82, "label_fname": "a" },
+        { "relative_pitch":  84, "label_fname": "a" },
+        { "relative_pitch":  90, "label_fname": "b" },
+        { "relative_pitch":  94, "label_fname": "b" },
+        { "relative_pitch":  96, "label_fname": "b" },
+        { "relative_pitch": 102, "label_fname": "c" }
+      ]
     }
 ]
