@@ -84,7 +84,8 @@
       { "key_code" : "KeyK",      "relative_pitch" :  60, "label_fname" : "f" },
       { "key_code" : "KeyL",      "relative_pitch" :  72, "label_fname" : "g" },
       { "key_code" : "Semicolon", "relative_pitch" :  84, "label_fname" : "a" },
-      { "key_code" : "Quote",     "relative_pitch" :  96, "label_fname" : "b" }
+      { "key_code" : "Quote",     "relative_pitch" :  96, "label_fname" : "b" },
+      { "key_code" : "Backslash", "relative_pitch" : 102, "label_fname" : "c" }
     ]
   },
   {
