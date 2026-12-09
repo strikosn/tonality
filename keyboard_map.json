@@ -22,6 +22,7 @@
       { "key_code" : "KeyL",      "relative_pitch" :  72, "label_fname" : "g" },
       { "key_code" : "Semicolon", "relative_pitch" :  84, "label_fname" : "a" },
       { "key_code" : "Quote",     "relative_pitch" :  94, "label_fname" : "b" },
+      { "key_code" : "Backslash", "relative_pitch" : 102, "label_fname" : "c" },
 
       { "key_code" : "KeyM",      "relative_pitch" :  66, "label_fname" : "f", "label_glevel" : 2 },
       { "key_code" : "Comma",     "relative_pitch" :  62, "label_fname" : "f", "label_glevel" : -2 }
